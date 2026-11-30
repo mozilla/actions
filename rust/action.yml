@@ -156,8 +156,8 @@ runs:
         VERSION: ${{ inputs.version }}
       run: |
         # renovate: depName=cargo-bins/cargo-binstall datasource=github-tags
-        BINSTALL_VERSION=1.28.0
-        BINSTALL_SHA=4b6fa09d0d1ef9740a0c332e31b9ae336f97efa0
+        BINSTALL_VERSION=1.29.0
+        BINSTALL_SHA=4d49f1d1ac88532b821c23d8f99c7ead3753d536
         curl -L --proto '=https' --tlsv1.2 -sSf \
           "https://raw.githubusercontent.com/cargo-bins/cargo-binstall/${BINSTALL_SHA}/install-from-binstall-release.sh" \
           | BINSTALL_VERSION="$BINSTALL_VERSION" bash
